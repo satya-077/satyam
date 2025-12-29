@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Satyam Vishwakarma</h1>
+            <p>Fresher Web Developer | Passionate about creating user-friendly web experiences</p>
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <!-- <a href="#team">My Team</a> -->
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>Hello! I'm a fresh web developer with a strong foundation in HTML, CSS, JavaScript, and modern
+                frameworks. As a recent graduate, I'm eager to apply my skills to real-world projects. I love
+                problem-solving and creating intuitive interfaces that enhance user experiences.</p>
+            <img src="Img/DEV.jpeg" alt="Developer img" class="profile-pic">
+        </div>
+    </section>
+
+    <!-- Skills -->
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill">
+                    <h3>Frontend</h3>
+                    <ul>
+                        <li>HTML5 & CSS3</li>
+                        <li>JavaScript (ES6+)</li>
+                        <!-- <li>React.js</li> -->
+                        <li>Responsive Design (Bootstrap, Flexbox)</li>
+                    </ul>
+                </div>
+                <div class="skill">
+                    <h3>Backend</h3>
+                    <ul>
+                        <li>Node.js</li>
+                        <!-- <li>Express.js</li> -->
+                        <li>MongoDB</li>
+                        <!-- <li>RESTful APIs</li> -->
+                    </ul>
+                </div>
+                <div class="skill">
+                    <h3>Tools & Others</h3>
+                    <ul>
+                        <li>Git & GitHub</li>
+                        <li>VS Code</li>
+                        <li>Figma (UI/UX Design)</li>
+                        <li>Basic SEO & Performance Optimization</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project">
+                    <h3>Personal Blog Website</h3>
+                    <p>A responsive blog built with HTML, CSS, and JavaScript. Features include dynamic content loading
+                        and a clean design.</p>
+                    <a href="https://satya-077.github.io/satyamblog/" target="_blank">View on GitHub</a> | 
+                    <!-- <a href="https://blogdemo.netlify.app" target="_blank" >Live Demo</a> -->
+                </div>
+                <div class="project" >
+                    <h3>Weather App</h3>
+                    <p>An app that fetches real-time weather data using APIs. Built with React and styled with CSS.</p>
+                    <a href="https://satya-077.github.io/weather/" target="_blank">View on GitHub</a> |
+                     <!-- <a href="https://satya-077.github.io/weather/"target="_blank">Live Demo</a> -->
+                </div>
+                <div class="project">
+                    <h3>Working on It.....</h3>
+                    <p>A mock e-commerce page with product listings and a shopping cart. Uses JavaScript for
+                        interactivity.</p>
+                    <a href="#" target="_blank">View on GitHub</a> |
+                     <!-- <a href="https://yourecommerce.netlify.app" target="_blank">Live Demo</a> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Educations -->
+
+    <section id="education">
+        <div class="container">
+            <h2>Education</h2>
+            <div class="education-item">
+                <h3>Bachelor of Computer Applicatoin</h3>
+                <p>JS University, Shikohabad, India | Graduated: 2025</p>
+                <p>Relevant Coursework: Web Development, Data Structures, Algorithms</p>
+            </div>
+
+            <!-- Educational Details -->
+
+            <div class="education-item">
+
+            </div>
+        </div>
+    </section>
+    <!-- Contact Details -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p>Let's connect! I'm open to opportunities and collaborations.</p>
+           <form id="contactForm" action="mailto:satyam070103@gmail.com" mathod="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="subject">Subject:</label>
+            <input type="text" id="subject" name="subject" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit" id="bn">Send Message</button>
+        </form>
+            <div class="social-links">
+                <a href="https://github.com/satya-077" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/satyam-vishwakarma-97118a237/" target="_blank">LinkedIn</a>
+                <a href="mailto:satyamvishwakarma9621@gmail.com" mathod="post" >Email</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+
+        </div>
+    </footer>
+
+    <script src="JS/script.js"></script>
+     <!-- <script src="/Testing/script.js"></script> -->
+     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</body>
+
+</html>
